@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ananya Pundir | Strategy, Operations and Growth</title>
+<meta name="description" content="Ananya Pundir, MBA from IIM Rohtak. Cut solar proposal time from 30 minutes to 2 with generative AI and built a ₹30 Cr+ pipeline in 90 days.">
+<meta property="og:title" content="Ananya Pundir | Strategy, Operations and Growth">
+<meta property="og:description" content="Proposals took 30 minutes. Now they take 2. Strategy, operations and growth work by Ananya Pundir.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pundirannie07-cell.github.io/">
+<meta name="theme-color" content="#EDF2F8">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23112B52'/><rect x='6' y='6' width='9' height='20' fill='%23FFC220'/><rect x='17' y='6' width='9' height='20' fill='%232F5597'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#EDF2F8;--white:#fff;--ink:#112B52;--body:#3B4E6B;--cell:#2F5597;--line:#C6D3E4;--sun:#FFC220;
+--display:"Bricolage Grotesque",system-ui,sans-serif;--text:"Instrument Sans",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;color-scheme:light}
+body{background:var(--sky);color:var(--body);font:400 1.0625rem/1.6 var(--text);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+a{color:var(--ink);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:3px}
+h1,h2,h3{font-family:var(--display);color:var(--ink);font-weight:700;text-wrap:balance}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 0}
+header strong{font-family:var(--display);color:var(--ink);font-size:1.125rem}
+nav{display:flex;gap:24px}
+nav a{text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+.hero{padding:56px 0 88px;display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+h1{font-size:clamp(2.5rem,5.6vw,4.25rem);line-height:1.02;letter-spacing:-.03em}
+.hero p{margin-top:24px;max-width:46ch;font-size:1.1875rem}
+.btn{display:inline-block;margin-top:32px;background:var(--ink);color:#fff;padding:13px 22px;border-radius:8px;font-weight:600;text-decoration:none}
+.btn:hover{background:var(--cell)}
+/* the panel: one cell per minute */
+.panel{background:var(--ink);padding:14px;border-radius:12px;display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+.panel i{aspect-ratio:1;border-radius:3px;background:var(--cell);transition:background .35s;transition-delay:calc(var(--n)*22ms)}
+.panel i.on{background:var(--sun)}
+.ctrl{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 20px;margin-top:18px}
+.ctrl output{font-family:var(--display);font-weight:700;font-size:1.375rem;color:var(--ink)}
+.seg{display:flex;border:1px solid var(--ink);border-radius:8px;overflow:hidden}
+.seg button{font:600 .9375rem var(--text);padding:10px 16px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.seg button:focus-visible{outline-offset:-4px}
+.note{font-size:.9375rem;margin-top:10px}
+.work{background:var(--white);padding:88px 0}
+h2{font-size:clamp(1.875rem,3.6vw,2.625rem);letter-spacing:-.02em;line-height:1.1}
+.case{display:grid;grid-template-columns:240px 1fr;gap:12px 56px;padding:40px 0;border-top:1px solid var(--line)}
+.case:first-of-type{margin-top:40px}
+.case b{font:700 2.5rem/1.05 var(--display);color:var(--ink);letter-spacing:-.02em}
+.case b span{display:block;font:500 1rem/1.4 var(--text);letter-spacing:0;color:var(--body);margin-top:8px}
+.case h3{font-size:1.5rem;line-height:1.2;margin-bottom:10px}
+.case p{max-width:62ch}
+.case p+p{margin-top:12px}
+.path{padding:88px 0}
+.path ul{list-style:none;padding:0;margin-top:36px}
+.path li{display:grid;grid-template-columns:200px 1fr;gap:4px 56px;padding:20px 0;border-top:1px solid var(--line)}
+.path li>span{font-variant-numeric:tabular-nums}
+.path h3{font-size:1.1875rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:72px}
+.two h2{font-size:1.625rem;margin-bottom:14px}
+.end{background:var(--ink);color:#D5DFEE;padding:80px 0}
+.end h2{color:#fff;max-width:18ch}
+.end p{margin-top:16px;max-width:52ch}
+.end .btn{background:var(--sun);color:var(--ink)}
+.end .btn:hover{background:#fff}
+.end a.gh{color:#fff;margin-left:22px;font-weight:500}
+@media(max-width:820px){
+.hero{grid-template-columns:1fr;gap:48px;padding:32px 0 64px}
+.panel{grid-template-columns:repeat(10,1fr)}
+.case,.path li{grid-template-columns:1fr}
+.work,.path,.end{padding:64px 0}
+.two{grid-template-columns:1fr;gap:36px;margin-top:56px}
+nav{gap:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.panel i{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><strong>Ananya Pundir</strong><nav aria-label="Main"><a href="#work">Work</a><a href="#path">Path</a><a href="#contact">Contact</a></nav></header>
+<main id="top">
+<section class="hero">
+<div>
+<h1>Proposals took 30 minutes. Now they take 2.</h1>
+<p>I'm Ananya, an IIM Rohtak MBA who finds the slow part of a business and rebuilds it. At SolarSquare Energy I sell rooftop solar to housing societies, and design the tools and models behind the pitch.</p>
+<a class="btn" href="#work">See the work</a>
+</div>
+<div>
+<div class="panel" id="panel" role="img" aria-label="Solar panel of 30 cells, one per minute. Before: 30 lit. After: 2 lit."></div>
+<div class="ctrl"><output id="out" aria-live="polite">2 minutes</output>
+<div class="seg"><button type="button" id="b" aria-pressed="false">Before</button><button type="button" id="a" aria-pressed="true">After</button></div></div>
+<p class="note">Each cell is one minute spent on a proposal.</p>
+</div>
+</section>
+</main>
+</div>
+<section class="work" id="work"><div class="wrap">
+<h2>Selected work</h2>
+<article class="case"><b>15x<span>faster proposals</span></b><div><h3>An AI proposal engine the whole team uses</h3>
+<p>Before a housing society can decide on solar, its committee needs a technical proposal, a returns workbook and a funding comparison. Putting that together took about 30 minutes each time.</p>
+<p>I designed a generative-AI engine that produces the full set in 2 minutes. It is now used across our 10-member business development team.</p></div></article>
+<article class="case"><b>₹30 Cr+<span>pipeline in 90 days</span></b><div><h3>A sales pipeline, built from the first call</h3>
+<p>I built a pipeline across 80+ housing societies in my first three months, handling lead generation, committee pitches, negotiation and closure.</p>
+<p>Committees vote on payback, not kilowatts. So I made 50+ financial models that put payback and lifetime savings first.</p></div></article>
+<article class="case"><b>106<span>pages of market research</span></b><div><h3>A reference guide to residential solar in India</h3>
+<p>I put together a market reference on Indian residential solar and a field sales playbook, and benchmarked 4 to 5 competitors on price, structures, warranties and maintenance.</p></div></article>
+<article class="case"><b>7<span>global exchanges compared</span></b><div><h3>Where NSE stands among its peers</h3>
+<p>As a summer intern at the National Stock Exchange of India, I compared IPO and listing practices at seven exchanges, including NYSE, Nasdaq, Shanghai and Shenzhen. The business development team used the findings.</p></div></article>
+</div></section>
+<section class="path" id="path"><div class="wrap">
+<h2>Path so far</h2>
+<ul>
+<li><span>Apr 2026 to now</span><div><h3>Business Development Manager, SolarSquare Energy</h3><p>Rooftop solar for cooperative housing societies in the Mumbai region</p></div></li>
+<li><span>Apr to Jun 2025</span><div><h3>Summer Intern, National Stock Exchange of India</h3><p>Business development, data and projects</p></div></li>
+<li><span>2025</span><div><h3>Business Technology Intern, R.dx Architects</h3><p>Brought AI tools into client presentations and trained teams on prompt writing</p></div></li>
+<li><span>Apr to Jun 2024</span><div><h3>Corporate Affairs Intern, Cipla</h3><p>Mapped India's top five e-pharma platforms and presented channel recommendations to senior leadership</p></div></li>
+<li><span>2021 to 2026</span><div><h3>MBA and BBA, IIM Rohtak</h3><p>Logistics Head for TEDx IIM Rohtak; PR Head of ArthaShastra, the economics club</p></div></li>
+</ul>
+<div class="two">
+<div><h2>What I work with</h2><p>Financial modelling, market research, competitive analysis, B2B sales and process automation. Mostly in Excel, Power BI, PowerPoint, n8n and Claude.</p></div>
+<div><h2>Recognition</h2><p>National finalist, Wazir's Strat Gem, IIM Rohtak (2023). Second place, finance case study, Ramanujan College (2022).</p></div>
+</div>
+</div></section>
+<footer class="end" id="contact"><div class="wrap">
+<h2>Got a slow process or a new market?</h2>
+<p>I enjoy talking about strategy, operations and AI that people actually use. LinkedIn is the best place to reach me.</p>
+<a class="btn" href="https://www.linkedin.com/in/ananya-pundir-712541255" target="_blank" rel="noopener">Message me on LinkedIn</a><a class="gh" href="https://github.com/pundirannie07-cell" target="_blank" rel="noopener">GitHub</a>
+</div></footer>
+<script>
+const p=document.getElementById('panel'),o=document.getElementById('out'),b=document.getElementById('b'),a=document.getElementById('a');
+for(let n=0;n<30;n++){const c=document.createElement('i');c.style.setProperty('--n',n);p.append(c)}
+function show(m){[...p.children].forEach((c,n)=>c.classList.toggle('on',n<m));o.textContent=m+' minutes';b.setAttribute('aria-pressed',m===30);a.setAttribute('aria-pressed',m===2)}
+b.onclick=()=>show(30);a.onclick=()=>show(2);
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)show(2);else{show(30);setTimeout(()=>{if(o.textContent==='30 minutes')show(2)},1600)}
+</script>
+</body>
+</html>
